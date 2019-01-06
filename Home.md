@@ -1,8 +1,8 @@
 # airFoil_tools (FreeCAD workbench concept)
 
-## This workbench is intended for easy and fast generation of airfoils profiles for CAD usage.
+## This workbench is intended for easy and fast generation way of airfoils profiles for CAD usage with FreeCAD (v0.18 tested).
 
-## Usage:
+## Comands:
 
 ### airFoilShape:
 
