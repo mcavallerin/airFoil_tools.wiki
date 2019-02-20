@@ -29,9 +29,12 @@ width="400" height="300" />
 
 Plot window, allow you to preview the foil (values not kept).
 You can insert multiple airfoils by clicking "Apply" button; "OK" button confirm and close pop-up window.
-Each time a foilSketX (X progressive Number) it's generated.
+Each time a foilSketchX (X progressive Number) it's generated.
 
-FC 0.18-daily: Label 2 on property show information for current airfoil
+FC 0.18-daily: Label 2 on property shows information for current airfoil
+FC 0.18 assy3 fork: Description shows information for current airfoils
+
+e.g. 4415c100.0r100, where 4415 = NACA4digit c100.0 = chordlenght r100 = resolution points
 
 ### wingExtruderPipe:
 
