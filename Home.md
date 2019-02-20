@@ -4,6 +4,8 @@
 ## Concept:
 All foils lies on XY plane.
 At this stage only 4digit NACA allowed.
+master --> assy3 fork of FreeCAD
+FreeCAD_daily --> FC 0.18
 ##Requirements:
 * FreeCAD 0.18 daily or higher, working better on ass3 fork of FreeCAD
 * numpy module
