@@ -4,6 +4,9 @@
 ## Concept:
 All foils lies on XY plane.
 At this stage only 4digit NACA allowed.
+Working better on ass3 fork of freeCAD
+
+Development note: trying to merge on master branch the daily version.
 
 ## Commands:
 ### airFoil2D:
