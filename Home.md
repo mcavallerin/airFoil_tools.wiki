@@ -6,7 +6,7 @@ All foils lies on XY plane.
 At this stage only 4digit NACA allowed.
 
 ## Commands:
-### airFoilShape:
+### airFoil2D:
 
 <img src="https://raw.githubusercontent.com/mcavallerin/airFoil_tools/master/Resources/icons/airFoilShaper.png" width="80" height="60" />
 
@@ -36,9 +36,26 @@ FC 0.18 assy3 fork: Description shows information for current airfoils
 
 e.g. 4415c100.0r100, where 4415 = NACA4digit c100.0 = chordlenght r100 = resolution points
 
+## Generation Commands:
 ### wingExtruderPipe:
+This command use additivePipe PartDesign WB to generate the foils; it generates automatically a path along the leading edge of each foil.
+Options available as for original command, after creation, on property tab.
+
+### wingExtruderLoft:
+This command use loft PartDesign WB to generate the foils
+Options available as for original command, after creation, on property tab.
+
+## Edit Commands:
+
+### insertFoil:
+This command allow to a single foil on a 3D feature after it has been created.
+
+### replaceFoil:
+This command allow to replace a single foil on a 3D feature.
 
 
+### replaceProfile:
+This command allow to replace the Profile sketch on a 3D feature.
 
 
 
