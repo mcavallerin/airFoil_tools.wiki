@@ -22,7 +22,7 @@ This command allows the creation of the airfoils on XY plane and to draw them at
 When clicked a pop-up window appears:
 
 ![](https://github.com/mcavallerin/airFoil_tools/blob/master/wikiImages/popUp-window1.png)
-width="400" height="300" />
+
 
 * Define maximum chamber [X...]: max camber m: [0-9]
 * location of max chamber [.X..]: location of max chamber p: [0-9]
@@ -31,15 +31,15 @@ width="400" height="300" />
 * resolution [pts]: number of grid points for interpolation
 * leading edge offset [mm]: offset location of current airfoil on X axis
 * profile plane offset [mm]: offset location of current airfoil on Z axis
-* plot: preview of airfoil with current settings (after closing window default values resotored)
+* plot: preview of airfoil with current settings (after closing window default values restored)
 * linear spacing: points on X axis are equally spaced
 * cosine spacing: used with higher chamber values for good approximation of the leading edge
 
-Plot window, allow you to preview the foil (values not kept).
 You can insert multiple airfoils by clicking "Apply" button; "OK" button confirm and close pop-up window.
 Each time a foilSketchX (X progressive Number) it's generated.
 
 FC 0.18-daily: Label 2 on property shows information for current airfoil
+
 FC 0.18 assy3 fork: Description shows information for current airfoils
 
 e.g. 4415c100.0r100, where 4415 = NACA4digit c100.0 = chordlenght r100 = resolution points
